@@ -41,3 +41,49 @@
    ```bash
    git clone [https://github.com/YOUR_USERNAME/offgrid-app.git](https://github.com/YOUR_USERNAME/offgrid-app.git)
    cd offgrid-app
+
+   Install dependencies:
+
+Bash
+npm install
+Configure Environment Variables:
+Create a .env file in the root directory and add your Supabase credentials:
+
+Code snippet
+EXPO_PUBLIC_SUPABASE_URL=[https://your-supabase-project.supabase.co](https://your-supabase-project.supabase.co)
+EXPO_PUBLIC_SUPABASE_ANON_KEY=your-supabase-anon-key
+Start the Development Server:
+
+Bash
+npx expo start
+Launch on Device:
+Scan the generated QR code using the Expo Go application on your phone.
+
+📂 Project Structure
+Plaintext
+offgrid-app/
+├── context/
+│   └── AuthContext.tsx     # Supabase authentication state provider
+├── lib/
+│   └── supabase.ts         # Supabase client instantiation & storage engine
+├── screens/
+│   ├── AuthScreen.tsx      # Sign-in and Sign-up authentication layout
+│   ├── FocusScreen.tsx     # Focus mode selection and session launcher
+│   ├── StatsScreen.tsx     # Focus history and performance analytics
+│   └── SettingsScreen.tsx  # Account management and sign-out controls
+├── App.tsx                 # App entry point & Safe Area Provider
+├── MainNavigation.tsx      # Bottom Tab Navigator configuration
+├── README.md               # Project documentation
+└── package.json            # Dependencies and Expo scripts
+📜 License
+Distributed under the MIT License.
+
+
+---
+
+Once created, run your Git commands:
+
+```bash
+git add .
+git commit -m "feat: initial commit with auth, tab navigation, and readme"
+git push -u origin main
